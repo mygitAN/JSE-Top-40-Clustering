@@ -2,10 +2,12 @@
 
 No test reads the study's price panel or memberships. Every company, score
 and price path below is made up so that the expected answer can be worked
-out by hand.
+out by hand. The one exception, RecordTests, reads no prices either: it only
+checks that the committed December 2025 outputs still match their manifest.
 """
 
 import itertools
+import json
 import tempfile
 import unittest
 from datetime import date
@@ -273,6 +275,20 @@ class EndToEndTests(unittest.TestCase):
             wealth = pd.read_csv(output / 'wealth.csv', index_col=0)
             self.assertAlmostEqual(outcomes.loc['neutral', 'terminal_wealth'],
                                    wealth['neutral'].iloc[-1])
+
+
+class RecordTests(unittest.TestCase):
+    """The committed December 2025 run is a record: its files must not drift."""
+
+    def test_december_run_matches_its_manifest(self):
+        # The notebook's section 9 displays these files, so an edited or
+        # regenerated output must fail here rather than change what is shown.
+        run = pf.ROOT / 'research' / 'peer_stability' / 'run_dec2025'
+        manifest = json.loads((run / 'manifest.json').read_text(encoding='utf-8'))
+        self.assertTrue(manifest['outputs'])
+        for name, recorded in manifest['outputs'].items():
+            with self.subTest(file=name):
+                self.assertEqual(pf.sha256(run / name), recorded)
 
 
 if __name__ == '__main__':

@@ -27,8 +27,11 @@ clusters are economically meaningful is still weak:
 - **Scaling fitted on June 2025 lets one feature dominate later dates.** In
   December 2025 the one-year return carries a third to two thirds of the total
   scaled variance, whichever feature set is used.
-- **There is no external validation yet**, and the only noise reference is
-  agreement between random seeds.
+- **External validation does not favour the clusters.** Over the six months
+  after June and December 2025, sector peers' daily returns were more strongly
+  correlated than cluster peers' (see [research/comovement](research/comovement/README.md)).
+  The June 2026 evaluation is held out until 5 January 2027.
+- **The only noise reference is agreement between random seeds.**
 
 Next steps are listed at the end.
 
@@ -117,9 +120,11 @@ the same settings:
 
 Each run writes the full specification, with package versions, to
 `model_specification.csv` and `summary.md`. The settings were chosen after
-exploring the June 2025 data, and k=8 is the original paper's choice (it matched
-eight sector labels); neither is pre-registered or evidence of eight natural
-groups.
+exploring the June 2025 data. k=8 follows the original paper: it matches the
+eight recorded sectors, so peer groups and sectors can be compared at the same
+level of detail. Only the number of categories came from the sectors; the
+hierarchy decides which instruments belong together. Neither choice is
+pre-registered, and k=8 is not evidence of eight natural groups.
 
 The original paper's recipe (t-SNE, perplexity 5, then the same clustering) stays
 in the model comparison as the `tsne_hierarchical` row, for reference.
@@ -178,10 +183,10 @@ Source attribution is in the workbook. Third-party data is not relicensed here.
    scaling, and report how many shifts survive the choice.
 2. **Noise floor.** Resample instruments within each date and compare
    date-to-date change against within-date variability.
-3. **External validation.** Test whether clusters at one date explain return
-   co-movement over the following six months better than sector labels and
-   random partitions. This needs daily prices, which are not in the repository.
-   Fix the evaluation rules before the 31 December 2026 window closes.
+3. **External validation.** Done for the June and December 2025 groupings
+   (see [research/comovement](research/comovement/README.md)). The rules for the
+   June 2026 groupings are frozen; run that evaluation on or after 5 January
+   2027, once the July to December 2026 window has closed.
 4. **Data.** Verified point-in-time share counts for all instruments, and total
    (not JSE-only) volume for foreign-listed companies.
 

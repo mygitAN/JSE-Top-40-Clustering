@@ -152,7 +152,9 @@ which is also why both lines report the same group EPS and dividends.
    The settings came from exploring June 2025: an author-specified sweep fixed
    3 neighbours and min_dist 0.01, while an earlier 36-combination grid had
    preferred min_dist 0.1. k=8, average linkage and Manhattan distance follow the
-   original paper. The paper's own recipe (t-SNE, perplexity 5, the same
+   original paper. k=8 matches the eight recorded sectors, so peer groups and
+   sectors can be compared at the same level of detail; only the number of
+   categories came from the sectors. The paper's own recipe (t-SNE, perplexity 5, the same
    clustering) remains in the comparison table as `tsne_hierarchical`.
 5. **Scores.** Silhouette and Davies-Bouldin in both the representation and the
    scaled feature space, with cluster sizes and singleton counts. DBSCAN noise is
@@ -172,9 +174,13 @@ Every date is fitted independently. No setting is tuned on a later date.
 - **Scores are not comparable across feature sets.** Each is computed in its own
   space. Compare cluster sizes, seed agreement and cross-set agreement instead.
 - **Alignment.** Cluster numbers are matched date to date by a Hungarian
-  assignment on Jaccard overlap among continuing instruments. A cluster with no
-  overlap gets a new number, and a retired number is never reused. Entries and
-  exits are separate events, never cluster changes.
+  assignment on Jaccard overlap among continuing instruments. Only a pair with
+  at least one shared member carries the earlier number forward. The assignment
+  can pair clusters with no overlap; the later cluster then gets a new number,
+  and the retired number is never reused. Entries and exits are separate
+  events, never cluster changes. A complete history is stable if its aligned
+  number never changes and shifted otherwise. A stable number does not mean the
+  same peers: OUTsurance keeps its number but is alone in December 2025.
 - **Distance screen.** Squared Mahalanobis distance from the same-date mean in
   the scaled feature space, compared with the Beta reference for an individual
   same-sample distance under multivariate normality. The data are not normal, so
@@ -205,4 +211,6 @@ the paper.
 - Revenue is not defined uniformly across sectors (banks report total income).
 - With 41 instruments and eight clusters, several clusters have two to four
   members; small changes in inputs move them.
-- No external validation and no resampling-based noise floor have been run.
+- No resampling-based noise floor has been run. External validation (forward
+  return co-movement, `research/comovement/`) covers the June and December 2025
+  groupings; the June 2026 evaluation is held out until 5 January 2027.
