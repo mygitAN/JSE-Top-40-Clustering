@@ -1,6 +1,6 @@
 # Addendum: held-out repeat at the June 2026 formation date
 
-**Freeze commit: TO BE FILLED | Freeze date: TO BE FILLED | No July to December 2026 returns examined**
+**Freeze commit: f8dfa2dfd8622c6d8fd43d00a85c780609e150fb | Freeze date: 19 December 2026 | No July to December 2026 returns examined**
 
 This addendum repeats the experiment in the main design note,
 [protocol.md](protocol.md), at the 30 June 2026 formation date. One
