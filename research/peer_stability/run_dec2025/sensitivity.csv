@@ -1,0 +1,236 @@
+check,quantity,value
+score: retention,neutral,-0.024108612910883054
+score: retention,risk_averse,-0.021414995740497794
+score: retention,risk_seeking,-0.02722172299440137
+score: retention,d_plus,0.0026936171703852603
+score: retention,d_minus,-0.003113110083518316
+score: aligned_label,neutral,-0.024108612910883054
+score: aligned_label,risk_averse,-0.00023826157933534622
+score: aligned_label,risk_seeking,-0.059345798209834405
+score: aligned_label,d_plus,0.023870351331547707
+score: aligned_label,d_minus,-0.035237185298951354
+score: seed_mean,neutral,-0.024108612910883054
+score: seed_mean,risk_averse,0.0008637103924136382
+score: seed_mean,risk_seeking,-0.04010998965482958
+score: seed_mean,d_plus,0.02497232330329669
+score: seed_mean,d_minus,-0.016001376743946524
+score: no_investec_pair,neutral,-0.024108612910883054
+score: no_investec_pair,risk_averse,0.009251484380860691
+score: no_investec_pair,risk_seeking,-0.04319287052281301
+score: no_investec_pair,d_plus,0.033360097291743745
+score: no_investec_pair,d_minus,-0.019084257611929955
+"full universe, entrant neutral",neutral,-0.018029092906767064
+"full universe, entrant neutral",risk_averse,0.014617847349037287
+"full universe, entrant neutral",risk_seeking,-0.03682881558369884
+"full universe, entrant neutral",d_plus,0.03264694025580435
+"full universe, entrant neutral",d_minus,-0.018799722676931776
+price-only returns,neutral,-0.02426812723364422
+price-only returns,risk_averse,0.009217569395605703
+price-only returns,risk_seeking,-0.04355084730912951
+price-only returns,d_plus,0.033485696629249925
+price-only returns,d_minus,-0.01928272007548529
+leave out ABG,neutral,-0.023390637655166954
+leave out ABG,risk_averse,0.010061438297848928
+leave out ABG,risk_seeking,-0.043108948480683196
+leave out ABG,d_plus,0.033452075953015886
+leave out ABG,d_minus,-0.01971831082551624
+leave out AGL,neutral,-0.02916267741295551
+leave out AGL,risk_averse,0.008442756261684649
+leave out AGL,risk_seeking,-0.0515191879960111
+leave out AGL,d_plus,0.03760543367464016
+leave out AGL,d_minus,-0.02235651058305559
+leave out ANG,neutral,-0.02305200696215995
+leave out ANG,risk_averse,0.01069020477788048
+leave out ANG,risk_seeking,-0.042738176195135265
+leave out ANG,d_plus,0.033742211740040426
+leave out ANG,d_minus,-0.019686169232975316
+leave out ANH,neutral,-0.03280263164469417
+leave out ANH,risk_averse,-0.006152478198717405
+leave out ANH,risk_seeking,-0.047560270326182166
+leave out ANH,d_plus,0.026650153445976765
+leave out ANH,d_minus,-0.014757638681487995
+leave out BHG,neutral,-0.03341376602539299
+leave out BHG,risk_averse,-0.007367095876409574
+leave out BHG,risk_seeking,-0.047837223199618945
+leave out BHG,d_plus,0.026046670148983417
+leave out BHG,d_minus,-0.014423457174225954
+leave out BID,neutral,-0.02638007286021821
+leave out BID,risk_averse,0.007269532040107744
+leave out BID,risk_seeking,-0.04536239665251239
+leave out BID,d_plus,0.03364960490032595
+leave out BID,d_minus,-0.01898232379229418
+leave out BTI,neutral,-0.0275070518056099
+leave out BTI,risk_averse,0.008812799587581667
+leave out BTI,risk_seeking,-0.04909928097845066
+leave out BTI,d_plus,0.03631985139319156
+leave out BTI,d_minus,-0.021592229172840764
+leave out BVT,neutral,-0.02536062989662809
+leave out BVT,risk_averse,0.008813687767623419
+leave out BVT,risk_seeking,-0.044638953229252334
+leave out BVT,d_plus,0.03417431766425151
+leave out BVT,d_minus,-0.019278323332624244
+leave out CFR,neutral,-0.026182136883126556
+leave out CFR,risk_averse,0.007005626182962728
+leave out CFR,risk_seeking,-0.04456000539968162
+leave out CFR,d_plus,0.03318776306608928
+leave out CFR,d_minus,-0.018377868516555065
+leave out CLS,neutral,-0.016464123344181143
+leave out CLS,risk_averse,0.011280967485794782
+leave out CLS,risk_seeking,-0.032958639060575966
+leave out CLS,d_plus,0.027745090829975925
+leave out CLS,d_minus,-0.016494515716394823
+leave out CPI,neutral,-0.02826826103999293
+leave out CPI,risk_averse,0.00740204582748543
+leave out CPI,risk_seeking,-0.049144787651719056
+leave out CPI,d_plus,0.03567030686747836
+leave out CPI,d_minus,-0.020876526611726128
+leave out DSY,neutral,-0.029060443664986984
+leave out DSY,risk_averse,0.007629157704142092
+leave out DSY,risk_seeking,-0.050687112361927744
+leave out DSY,d_plus,0.03668960136912908
+leave out DSY,d_minus,-0.02162666869694076
+leave out FSR,neutral,-0.026676647623805883
+leave out FSR,risk_averse,0.0070447174184119525
+leave out FSR,risk_seeking,-0.04580015379105974
+leave out FSR,d_plus,0.03372136504221784
+leave out FSR,d_minus,-0.01912350616725386
+leave out GFI,neutral,-0.018592736896473134
+leave out GFI,risk_averse,0.013715826181307175
+leave out GFI,risk_seeking,-0.03744247458775461
+leave out GFI,d_plus,0.03230856307778031
+leave out GFI,d_minus,-0.01884973769128148
+leave out GRT,neutral,-0.02445133175737829
+leave out GRT,risk_averse,0.010211561186916377
+leave out GRT,risk_seeking,-0.04397576615837202
+leave out GRT,d_plus,0.034662892944294664
+leave out GRT,d_minus,-0.019524434400993735
+leave out HAR,neutral,-0.018671383268536252
+leave out HAR,risk_averse,0.013662464500334523
+leave out HAR,risk_seeking,-0.03753587277015089
+leave out HAR,d_plus,0.03233384776887077
+leave out HAR,d_minus,-0.01886448950161464
+leave out IMP,neutral,-0.015218753442579494
+leave out IMP,risk_averse,0.0190281917207902
+leave out IMP,risk_seeking,-0.034949486872229756
+leave out IMP,d_plus,0.034246945163369694
+leave out IMP,d_minus,-0.01973073342965026
+leave out INVESTEC,neutral,-0.025767436455606713
+leave out INVESTEC,risk_averse,0.008167808783897277
+leave out INVESTEC,risk_seeking,-0.04488201153233543
+leave out INVESTEC,d_plus,0.03393524523950399
+leave out INVESTEC,d_minus,-0.01911457507672872
+leave out MNP,neutral,-0.017710893394485453
+leave out MNP,risk_averse,0.01100230609399432
+leave out MNP,risk_seeking,-0.03478095177465188
+leave out MNP,d_plus,0.028713199488479772
+leave out MNP,d_minus,-0.01707005838016643
+leave out MRP,neutral,-0.02578229266966783
+leave out MRP,risk_averse,0.008174992902560565
+leave out MRP,risk_seeking,-0.044938184447558975
+leave out MRP,d_plus,0.03395728557222839
+leave out MRP,d_minus,-0.019155891777891145
+leave out MTN,neutral,-0.033725360826206086
+leave out MTN,risk_averse,0.005627962696265024
+leave out MTN,risk_seeking,-0.056922159324543406
+leave out MTN,d_plus,0.03935332352247111
+leave out MTN,d_minus,-0.02319679849833732
+leave out NED,neutral,-0.0250107540367445
+leave out NED,risk_averse,0.009342845628575082
+leave out NED,risk_seeking,-0.0443609740019806
+leave out NED,d_plus,0.03435359966531958
+leave out NED,d_minus,-0.0193502199652361
+leave out NPH,neutral,-0.01634012606068976
+leave out NPH,risk_averse,0.01792039067031029
+leave out NPH,risk_seeking,-0.036078678493812
+leave out NPH,d_plus,0.03426051673100005
+leave out NPH,d_minus,-0.019738552433122242
+leave out NPN,neutral,-0.01785147889972902
+leave out NPN,risk_averse,0.013672097418919962
+leave out NPN,risk_seeking,-0.03630107571306807
+leave out NPN,d_plus,0.03152357631864898
+leave out NPN,d_minus,-0.01844959681333905
+leave out NRP,neutral,-0.025065486890621196
+leave out NRP,risk_averse,0.009257852085291512
+leave out NRP,risk_seeking,-0.044398662033712684
+leave out NRP,d_plus,0.03432333897591271
+leave out NRP,d_minus,-0.019333175143091488
+leave out OMU,neutral,-0.02171664296088737
+leave out OMU,risk_averse,0.010779562480900774
+leave out OMU,risk_seeking,-0.040871516352033156
+leave out OMU,d_plus,0.03249620544178815
+leave out OMU,d_minus,-0.019154873391145785
+leave out OUT,neutral,-0.027666803353288128
+leave out OUT,risk_averse,0.008777094055027832
+leave out OUT,risk_seeking,-0.049332778146879024
+leave out OUT,d_plus,0.03644389740831596
+leave out OUT,d_minus,-0.021665974793590895
+leave out PPH,neutral,-0.020172854267818018
+leave out PPH,risk_averse,0.010452041477553083
+leave out PPH,risk_seeking,-0.03837942015295175
+leave out PPH,d_plus,0.0306248957453711
+leave out PPH,d_minus,-0.018206565885133735
+leave out PRX,neutral,-0.01614831332309018
+leave out PRX,risk_averse,0.02694765506526616
+leave out PRX,risk_seeking,-0.04001289374261506
+leave out PRX,d_plus,0.043095968388356345
+leave out PRX,d_minus,-0.02386458041952488
+leave out REM,neutral,-0.02723735280358865
+leave out REM,risk_averse,0.008145099446602511
+leave out REM,risk_seeking,-0.04799187474044015
+leave out REM,d_plus,0.03538245225019116
+leave out REM,d_minus,-0.0207545219368515
+leave out RNI,neutral,-0.019125471958134525
+leave out RNI,risk_averse,0.01258555435270849
+leave out RNI,risk_seeking,-0.0377264209979205
+leave out RNI,d_plus,0.031711026310843014
+leave out RNI,d_minus,-0.018600949039785975
+leave out SBK,neutral,-0.027608941302672087
+leave out SBK,risk_averse,0.0057565922451774795
+leave out SBK,risk_seeking,-0.046530654162669965
+leave out SBK,d_plus,0.03336553354784957
+leave out SBK,d_minus,-0.01892171285999788
+leave out SHP,neutral,-0.02698095828230461
+leave out SHP,risk_averse,0.006359367666783912
+leave out SHP,risk_seeking,-0.04578881247200108
+leave out SHP,d_plus,0.03334032594908852
+leave out SHP,d_minus,-0.018807854189696473
+leave out SLM,neutral,-0.02184333252709605
+leave out SLM,risk_averse,0.013722779264565154
+leave out SLM,risk_seeking,-0.042013001143462944
+leave out SLM,d_plus,0.035566111791661206
+leave out SLM,d_minus,-0.020169668616366893
+leave out SOL,neutral,-0.039036372172288614
+leave out SOL,risk_averse,-0.011901032444502168
+leave out SOL,risk_seeking,-0.05434388637498157
+leave out SOL,d_plus,0.027135339727786444
+leave out SOL,d_minus,-0.015307514202692954
+leave out SSW,neutral,-0.013496775293676874
+leave out SSW,risk_averse,0.020729329390329933
+leave out SSW,risk_seeking,-0.03321550187305498
+leave out SSW,d_plus,0.0342261046840068
+leave out SSW,d_minus,-0.019718726579378103
+leave out VAL,neutral,-0.01851369322757751
+leave out VAL,risk_averse,0.010822874996197256
+leave out VAL,risk_seeking,-0.035954345651369256
+leave out VAL,d_plus,0.029336568223774766
+leave out VAL,d_minus,-0.017440652423791746
+leave out VOD,neutral,-0.026740668415854353
+leave out VOD,risk_averse,0.006956261606989608
+leave out VOD,risk_seeking,-0.04585031739662988
+leave out VOD,d_plus,0.03369693002284396
+leave out VOD,d_minus,-0.01910964898077553
+leave out WHL,neutral,-0.022038602218525345
+leave out WHL,risk_averse,0.013845580918411243
+leave out WHL,risk_seeking,-0.04228149022107408
+leave out WHL,d_plus,0.03588418313693659
+leave out WHL,d_minus,-0.020242888002548736
+costs 10 bp per side,neutral,-0.02605941979367421
+costs 10 bp per side,risk_averse,0.007357686895795634
+costs 10 bp per side,risk_seeking,-0.04530264238987991
+costs 25 bp per side,neutral,-0.028981970525159273
+costs 25 bp per side,risk_averse,0.0043348598316632625
+costs 25 bp per side,risk_seeking,-0.04816744905009651
+block of 5 trading days,d_plus_lower_2_5,-0.01091928389924706
+block of 5 trading days,d_plus_upper_97_5,0.06961406163291448
+block of 20 trading days,d_plus_lower_2_5,0.003331320644209008
+block of 20 trading days,d_plus_upper_97_5,0.0628440700762053

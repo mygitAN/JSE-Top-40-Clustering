@@ -1,0 +1,63 @@
+{
+  "stage": "run",
+  "formation": "2025-12-31",
+  "window": {
+    "earlier": "2025-06-30",
+    "window_end": "2026-06-30",
+    "not_before": null
+  },
+  "created": "2026-12-19",
+  "inputs": {
+    "results/longitudinal/umap/cluster_histories.csv": "f6515eb1a1a04c32b80c0677bf366ffe051dfee7b9c500c1409ff008ac996772",
+    "research/comovement/inputs/partitions.csv": "aaf89819f154254f55ad2ab57c339438f70ea59eeb290e9f80a4a80248cb382c",
+    "research/peer_stability/protocol.md": "87bfd25497789cb68069c0472ec97c92b9ecc58a42db72d25ce43c290bc7ae92",
+    "research/peer_stability/peer_portfolio_june2026_addendum.md": "ea869b5813d9ba91e57717a41622467e02811d527cb819eb6e789247b041d34a",
+    "research/peer_stability/portfolio.py": "a702225329c8dc4db3e5d40d492721d4d7cdb9dbfefd5155c2a1dc57e85878dc",
+    "research/peer_stability/scores.py": "9864727550195c88347b50e2fdd4b632e7e2a40d761dddce74564211387b889d",
+    "validation/forward_comovement/data/cohorts.csv": "89c5a7aa6063cd75794068455299c354db6d573c975dcce0a929d2c3aa0a2c37",
+    "validation/forward_comovement/data/prices.csv": "ba8ec687f6ef1d7c1c93645faa1f378f4d7309afca9640fd60216a4ff654ae7c"
+  },
+  "parameters": {
+    "capital": 100000.0,
+    "offset": 0.1,
+    "move_limit": 0.4,
+    "permutations": 9999,
+    "dirichlet_draws": 10000,
+    "dirichlet_units": 10,
+    "bootstrap_draws": 5000,
+    "block": 10,
+    "costs": [
+      0.001,
+      0.0025
+    ],
+    "seeds": {
+      "dirichlet_risk_averse": 421,
+      "dirichlet_risk_seeking": 422,
+      "primary_shuffle": 423,
+      "bootstrap": 424,
+      "bootstrap_5": 425,
+      "bootstrap_20": 426,
+      "sector_shuffle": 427
+    }
+  },
+  "versions": {
+    "python": "3.11.14",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3"
+  },
+  "outputs": {
+    "allocation_draws.csv": "a060f4c2bf7852b4753b39c60006fd1186bcf0a82d5ef01e09897c5a5de7c66e",
+    "allocation_summary.csv": "b85896f6b8b75aa6ccf68a797804efc34b3d01cceeffd9d836f56f3248147b9f",
+    "attribution.csv": "86647f7a9edd62fa5946e36754f90669097acec47e37c68f14014e51a4ab8969",
+    "company_weights.csv": "80f15bf4888066b8e4b5d015436869d4993e259db0af1640969196fce3173a87",
+    "contrasts.csv": "8bcc0089ef5f2d8163419e9d5f09d1358a1816753bc6729a4ccc6abbcc324efa",
+    "daily_returns.csv": "eb75a571854b54663b9fef51d119da15e65815cde63059359d06a668542c54f7",
+    "data_check.csv": "d5c3d7b95c723cea7d9391117d01bfbbea9eb20e4df9d6c11d2316120e29e516",
+    "outcomes.csv": "d42a2209dffdbc32b4432a304c18f4a741fee6176902410be11baf42bf3799f5",
+    "score_summary.csv": "a6f408b117061d8862c1b703f20d0d4dd050fb6fb0a94afdcdf92e5366051d87",
+    "scores.csv": "edf46dbc6bc54c90c270936fc5bb81186be9e30a35c0d388b88382d1549317ed",
+    "sensitivity.csv": "4d8b2118674c4d87b043f5113299406043f98bfaf214a78477772adab7928203",
+    "wealth.csv": "150c2500333b574b617d793235a55cb054ef06021a39d730ea905b8828e2c4ab",
+    "weights.csv": "fb6b318c856069aa04fba59a0bf48b5900a7c75c08497e597ebcfc71147ccba0"
+  }
+}
